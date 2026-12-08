@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm Sherjeel</h1>
-<h3 align="center">I'm a developer from Canada</h3>
 
 - 🌱 I'm currently rewriting the **Almarah Classic Fit website** in React vite and deploying it on AWS
 
