@@ -2,7 +2,7 @@
 
 - 🌱 I'm currently rewriting the **Almarah Classic Fit website** in React vite and deploying it on AWS
 
-- 🔭 I’m planning to work on [Steam Ship Launcher](https://github.com/subvertReal/SteamShip-Launcher)
+- 🔭 I’m planning to work on [Steam Ship Launcher](https://github.com/subvertReal/SteamShip-Launcher) and [Steam Rocket](https://github.com/subvertReal/Steam-Rocket/tree/main)
 
 - ⚙️ I'm interested in developing software using ML
 
